@@ -201,12 +201,8 @@ def color_mask(bgr, lo, hi, open_k=5, close_k=9):
 
     return mask
 
-
-
 def largest_component(mask, min_area=200):
     """Маска крупнейшей компоненты (uint8 0/255) и её статистика; None — если компонент нет или она мала."""
-
-def largest_component(mask, min_area=200):
     n, labels, stats, centroids = cv2.connectedComponentsWithStats(mask, connectivity=8)
     if n <= 1:
         return None
@@ -231,13 +227,11 @@ def largest_component(mask, min_area=200):
 def chroma_key(img, bg, lo, hi, open_k=5, close_k=9, feather=2.0):
     """Объект по цвету → на новый фон. Возвращает (композит, маска объекта, статистика)."""
     h, w = img.shape[:2]
-    bg = cv2.resize(
-        bg, (w, h),
-        interpolation=cv2.INTER_AREA if bg.shape[0] > h else cv2.INTER_LINEAR)
-    
+    bg = cv2.resize(bg, (w, h), interpolation=cv2.INTER_AREA if bg.shape[0] > h else cv2.INTER_LINEAR)
     mask = color_mask(img, lo, hi, open_k, close_k)
-    result = largest_component(mask)
-    mask, component_stats = result
+    object_mask = cv2.bitwise_not(mask)
+    object_mask, component_stats = largest_component(object_mask)
+    mask = object_mask
     alpha = mask.astype(np.float32) / 255.0
 
     if feather > 0:
