@@ -1,0 +1,6 @@
+file,sheet,contour_found,contour_iou,contour_ms,hough_found,hough_iou,hough_ms,auto_found,auto_iou,auto_ms,auto_path,hough_ok_of_20
+corner.jpg,True,False,0.0,104.8,True,0.995,212.5,True,0.995,111.6,hough,20
+desk.jpg,True,True,0.994,14.9,True,0.998,98.2,True,0.994,16.6,contour,20
+nosheet.jpg,False,False,,13.7,False,,103.5,False,,103.1,,20
+plain.jpg,True,False,0.0,14.5,False,0.0,13.6,False,0.0,12.1,,0
+tiles.jpg,True,True,0.98,14.9,True,0.996,106.7,True,0.98,14.7,contour,18

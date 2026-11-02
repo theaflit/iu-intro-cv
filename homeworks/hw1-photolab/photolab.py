@@ -229,9 +229,7 @@ def chroma_key(img, bg, lo, hi, open_k=5, close_k=9, feather=2.0):
     h, w = img.shape[:2]
     bg = cv2.resize(bg, (w, h), interpolation=cv2.INTER_AREA if bg.shape[0] > h else cv2.INTER_LINEAR)
     mask = color_mask(img, lo, hi, open_k, close_k)
-    object_mask = cv2.bitwise_not(mask)
-    object_mask, component_stats = largest_component(object_mask)
-    mask = object_mask
+    mask, component_stats = largest_component(mask)
     alpha = mask.astype(np.float32) / 255.0
 
     if feather > 0:
