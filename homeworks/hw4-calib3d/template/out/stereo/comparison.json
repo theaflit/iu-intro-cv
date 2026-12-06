@@ -1,0 +1,116 @@
+{
+  "case1": {
+    "16/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.013100248019093558,
+      "coverage_pct": 100.0
+    },
+    "32/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.013100248019093558,
+      "coverage_pct": 100.0
+    },
+    "32/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.00855816496101822,
+      "coverage_pct": 100.0
+    },
+    "48/7": {
+      "valid_pixels": 16320,
+      "bad2_pct": 3.9215686274509802,
+      "rmse_px": null,
+      "coverage_pct": 96.07843137254902
+    },
+    "64/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 11.76470588235294,
+      "rmse_px": null,
+      "coverage_pct": 88.23529411764706
+    },
+    "depth": {
+      "gt_mean_m": 6.239999999999999,
+      "measured_mean_m": 6.239273291925465,
+      "mae_m": 0.0007267080745341659,
+      "coverage_pct": 100.0
+    }
+  },
+  "case2": {
+    "16/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.012944013587179906,
+      "coverage_pct": 100.0
+    },
+    "32/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.012916246632955463,
+      "coverage_pct": 100.0
+    },
+    "32/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.008288212712973177,
+      "coverage_pct": 100.0
+    },
+    "48/7": {
+      "valid_pixels": 16320,
+      "bad2_pct": 3.9215686274509802,
+      "rmse_px": null,
+      "coverage_pct": 96.07843137254902
+    },
+    "64/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 11.76470588235294,
+      "rmse_px": null,
+      "coverage_pct": 88.23529411764706
+    },
+    "depth": {
+      "gt_mean_m": 5.200000000000001,
+      "measured_mean_m": 5.199526186122119,
+      "mae_m": 0.0004738138778827579,
+      "coverage_pct": 100.0
+    }
+  },
+  "case3": {
+    "16/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.01337150345994839,
+      "coverage_pct": 100.0
+    },
+    "32/3": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.013425096874992791,
+      "coverage_pct": 100.0
+    },
+    "32/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 0.0,
+      "rmse_px": 0.008431370322474626,
+      "coverage_pct": 100.0
+    },
+    "48/7": {
+      "valid_pixels": 16320,
+      "bad2_pct": 3.9215686274509802,
+      "rmse_px": null,
+      "coverage_pct": 96.07843137254902
+    },
+    "64/5": {
+      "valid_pixels": 16320,
+      "bad2_pct": 11.76470588235294,
+      "rmse_px": null,
+      "coverage_pct": 88.23529411764706
+    },
+    "depth": {
+      "gt_mean_m": 7.799999999999998,
+      "measured_mean_m": 7.798899623803008,
+      "mae_m": 0.0011003761969904228,
+      "coverage_pct": 100.0
+    }
+  }
+}
